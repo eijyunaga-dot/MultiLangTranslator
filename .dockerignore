@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-standalone
+src-tauri
+.venv
+tts-worker
+.idea
+.git
+*.docx
+*.log
